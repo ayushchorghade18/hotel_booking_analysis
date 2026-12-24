@@ -21,3 +21,9 @@ desktop.ini
 
 # Logs
 *.log
+
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
